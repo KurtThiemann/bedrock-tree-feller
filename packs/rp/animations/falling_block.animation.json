@@ -1,0 +1,43 @@
+{
+  "format_version": "1.8.0",
+  "animations": {
+    "animation.tree_feller.falling_block.fall": {
+      "loop": true,
+      "bones": {
+        "fall": {
+          "position": [
+            "q.property('tree_feller:pivot_x')",
+            "q.property('tree_feller:pivot_y')",
+            "q.property('tree_feller:pivot_z')"
+          ],
+          "rotation": [0, "q.property('tree_feller:yaw')", 0]
+        },
+        "tilt": {
+          "rotation": ["v.angle", 0, 0]
+        },
+        "unyaw": {
+          "rotation": [0, "-q.property('tree_feller:yaw')", 0]
+        },
+        "unpivot": {
+          "position": [
+            "-q.property('tree_feller:pivot_x')",
+            "-q.property('tree_feller:pivot_y')",
+            "-q.property('tree_feller:pivot_z')"
+          ]
+        },
+        "block": {
+          "rotation": [
+            "q.property('tree_feller:block_axis') == 2 ? 90 : 0",
+            0,
+            "q.property('tree_feller:block_axis') == 1 ? 90 : 0"
+          ]
+        },
+        "rightItem": {
+          "position": [10.75, 3, 10.75],
+          "rotation": [-20, 45, 0],
+          "scale": 2.67
+        }
+      }
+    }
+  }
+}

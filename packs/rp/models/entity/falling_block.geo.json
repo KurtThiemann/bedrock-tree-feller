@@ -1,0 +1,24 @@
+{
+  "format_version": "1.12.0",
+  "minecraft:geometry": [
+    {
+      "description": {
+        "identifier": "geometry.tree_feller.falling_block",
+        "texture_width": 16,
+        "texture_height": 16,
+        "visible_bounds_width": 64,
+        "visible_bounds_height": 64,
+        "visible_bounds_offset": [0, 0, 0]
+      },
+      "bones": [
+        { "name": "root", "pivot": [0, 0, 0] },
+        { "name": "fall", "parent": "root", "pivot": [0, 0, 0] },
+        { "name": "tilt", "parent": "fall", "pivot": [0, 0, 0] },
+        { "name": "unyaw", "parent": "tilt", "pivot": [0, 0, 0] },
+        { "name": "unpivot", "parent": "unyaw", "pivot": [0, 0, 0] },
+        { "name": "block", "parent": "unpivot", "pivot": [0, 8, 0] },
+        { "name": "rightItem", "parent": "block", "pivot": [0, 8, 0] }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "name": "tree-feller",
+  "packs": [
+    {
+      "name": "rp",
+      "type": "resource",
+      "path": "packs/rp"
+    },
+    {
+      "name": "bp",
+      "type": "behavior",
+      "path": "packs/bp",
+      "dependencies": [
+        "rp"
+      ],
+      "scripts": {
+        "entry": "scripts/main.ts"
+      }
+    }
+  ]
+}

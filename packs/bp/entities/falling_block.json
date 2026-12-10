@@ -1,0 +1,45 @@
+{
+  "format_version": "1.21.0",
+  "minecraft:entity": {
+    "description": {
+      "identifier": "tree_feller:falling_block",
+      "is_spawnable": false,
+      "is_summonable": true,
+      "properties": {
+        "tree_feller:angle": { "type": "float", "range": [-360.0, 360.0], "default": 0.0, "client_sync": true },
+        "tree_feller:pivot_x": { "type": "float", "range": [-4096.0, 4096.0], "default": 0.0, "client_sync": true },
+        "tree_feller:pivot_y": { "type": "float", "range": [-4096.0, 4096.0], "default": 0.0, "client_sync": true },
+        "tree_feller:pivot_z": { "type": "float", "range": [-4096.0, 4096.0], "default": 0.0, "client_sync": true },
+        "tree_feller:yaw": { "type": "float", "range": [-360.0, 360.0], "default": 0.0, "client_sync": true },
+        "tree_feller:block_axis": { "type": "int", "range": [0, 2], "default": 0, "client_sync": true }
+      }
+    },
+    "component_groups": {
+      "tree_feller:despawn": {
+        "minecraft:instant_despawn": {}
+      }
+    },
+    "components": {
+      "minecraft:type_family": { "family": ["tree_feller_falling_block", "inanimate"] },
+      "minecraft:collision_box": { "width": 0.1, "height": 0.1 },
+      "minecraft:physics": { "has_gravity": false, "has_collision": false },
+      "minecraft:pushable": { "is_pushable": false, "is_pushable_by_piston": false },
+      "minecraft:knockback_resistance": { "value": 1.0 },
+      "minecraft:fire_immune": {},
+      "minecraft:body_rotation_blocked": {},
+      "minecraft:damage_sensor": {
+        "triggers": [{ "cause": "all", "deals_damage": "no" }]
+      },
+      "minecraft:timer": {
+        "looping": false,
+        "time": [60, 60],
+        "time_down_event": { "event": "tree_feller:despawn", "target": "self" }
+      }
+    },
+    "events": {
+      "tree_feller:despawn": {
+        "add": { "component_groups": ["tree_feller:despawn"] }
+      }
+    }
+  }
+}

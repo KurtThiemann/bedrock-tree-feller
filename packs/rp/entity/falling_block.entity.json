@@ -1,0 +1,26 @@
+{
+  "format_version": "1.10.0",
+  "minecraft:client_entity": {
+    "description": {
+      "identifier": "tree_feller:falling_block",
+      "materials": { "default": "entity_alphatest" },
+      "textures": { "default": "textures/blocks/stone" },
+      "geometry": { "default": "geometry.tree_feller.falling_block" },
+      "animations": {
+        "fall": "animation.tree_feller.falling_block.fall"
+      },
+      "scripts": {
+        "should_update_bones_and_effects_offscreen": true,
+        "initialize": [
+          "v.angle = q.property('tree_feller:angle');"
+        ],
+        "pre_animation": [
+          "v.angle = v.angle + (q.property('tree_feller:angle') - v.angle) * (1 - math.exp(-25 * q.delta_time));"
+        ],
+        "animate": ["fall"]
+      },
+      "render_controllers": ["controller.render.default"],
+      "enable_attachables": true
+    }
+  }
+}

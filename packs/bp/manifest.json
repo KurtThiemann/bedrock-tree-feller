@@ -1,0 +1,56 @@
+{
+  "format_version": 2,
+  "header": {
+    "name": "tree-feller-bp",
+    "description": "",
+    "uuid": "187aa182-8824-414c-b971-103304a9b7e1",
+    "version": [
+      1,
+      0,
+      0
+    ],
+    "min_engine_version": [
+      1,
+      26,
+      70
+    ]
+  },
+  "modules": [
+    {
+      "type": "data",
+      "uuid": "94ff32eb-5d22-4c8c-a7b6-5c10283c8279",
+      "version": [
+        1,
+        0,
+        0
+      ],
+      "description": "Behavior data"
+    },
+    {
+      "type": "script",
+      "uuid": "f571ee68-c52f-4a4c-9555-eba5fe88771b",
+      "version": [
+        1,
+        0,
+        0
+      ],
+      "description": "Scripts",
+      "language": "javascript",
+      "entry": "scripts/main.js"
+    }
+  ],
+  "dependencies": [
+    {
+      "uuid": "c16c784a-0605-4fe2-9a0c-212f629c895d",
+      "version": [
+        1,
+        0,
+        5
+      ]
+    },
+    {
+      "module_name": "@minecraft/server",
+      "version": "2.12.0"
+    }
+  ]
+}

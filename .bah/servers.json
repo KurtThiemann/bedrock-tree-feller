@@ -1,0 +1,36 @@
+{
+  "servers": {
+    "test": {
+      "id": "960132a2ca66",
+      "version": "latest",
+      "port": 19132,
+      "udpPorts": {
+        "start": 19133,
+        "end": 19133
+      },
+      "experiments": [],
+      "variables": {},
+      "properties": {},
+      "reload": {
+        "mode": "none"
+      },
+      "test": true
+    },
+    "dev": {
+      "id": "369b7bf59533",
+      "version": "latest",
+      "port": 19142,
+      "udpPorts": {
+        "start": 19143,
+        "end": 19143
+      },
+      "experiments": [],
+      "variables": {},
+      "properties": {},
+      "reload": {
+        "mode": "command",
+        "command": "reload"
+      }
+    }
+  }
+}
